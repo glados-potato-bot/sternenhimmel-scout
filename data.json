@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T10:04:46.152527Z",
+  "timestamp": "2026-11-29T18:42:39.711827Z",
   "location": {
     "lat": 49.5,
     "lon": 8.46,
@@ -34,16 +34,16 @@
     "seeing": 2.1
   },
   "iss": {
-    "lat": 28.9,
-    "lon": 137.12,
-    "altitude": 416.9,
-    "velocity": 27598
+    "lat": -8.27,
+    "lon": -155.3,
+    "altitude": 419.8,
+    "velocity": 27576
   },
   "moon": {
-    "phase": "waxing_gibbous",
-    "illumination": 70,
+    "phase": "first_quarter",
+    "illumination": 66,
     "rise": "19:42",
-    "set": "11:26"
+    "set": "11:45"
   },
   "meteors": [
     {
