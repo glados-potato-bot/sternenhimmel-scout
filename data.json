@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:58:32.278978Z",
+  "timestamp": "2026-12-18T02:04:36.009773Z",
   "location": {
     "lat": 49.5,
     "lon": 8.46,
@@ -34,22 +34,22 @@
     "seeing": 2.1
   },
   "iss": {
-    "lat": -34.28,
-    "lon": 6.89,
-    "altitude": 432.4,
-    "velocity": 27538
+    "lat": -33.36,
+    "lon": -39.16,
+    "altitude": 432.0,
+    "velocity": 27539
   },
   "moon": {
     "phase": "first_quarter",
-    "illumination": 57,
+    "illumination": 58,
     "rise": "11:21",
-    "set": "00:17"
+    "set": "01:34"
   },
   "meteors": [
     {
-      "name": "Geminiden",
-      "peak": "2026-12-14",
-      "zhr": 150,
+      "name": "Lyriden",
+      "peak": "2026-04-22",
+      "zhr": 20,
       "active": true
     }
   ]
