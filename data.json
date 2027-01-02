@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-02T02:50:13.900242Z",
+  "timestamp": "2027-01-02T10:00:21.093712Z",
   "location": {
     "lat": 49.5,
     "lon": 8.46,
@@ -34,14 +34,14 @@
     "seeing": 2.1
   },
   "iss": {
-    "lat": 6.18,
-    "lon": -103.76,
-    "altitude": 420.9,
-    "velocity": 27569
+    "lat": -40.72,
+    "lon": 4.7,
+    "altitude": 426.4,
+    "velocity": 27566
   },
   "moon": {
     "phase": "waxing_crescent",
-    "illumination": 27,
+    "illumination": 24,
     "rise": "02:33",
     "set": "11:29"
   },
